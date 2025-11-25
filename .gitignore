@@ -1,4 +1,6 @@
 # Cache files
+
+autogit.py
 .DS_Store
 __pycache__/
 *.py[cod]
